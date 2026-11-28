@@ -1,6 +1,6 @@
 # Kafka Deep Dive
 
-Eight standalone Java 17 labs for Kafka interview prep. Each concept note has a diagram, explanation, code excerpt and a GitHub link to the exact source lines. Everything is Markdown: read it in a local editor or on GitHub without exporting a PDF. The core labs use the Kafka Java client; the ecosystem lab also uses Kafka Streams and Spring Boot with JDBC.
+Eight standalone Java 17 labs for Kafka. Each concept note has a diagram, explanation, code excerpt and a GitHub link to the exact source lines. Everything is Markdown: read it in a local editor or on GitHub without exporting a PDF. The core labs use the Kafka Java client; the ecosystem lab also uses Kafka Streams and Spring Boot with JDBC.
 
 ## Run a lab
 
